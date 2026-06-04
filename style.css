@@ -1,0 +1,55 @@
+body{
+  background-color: #101010;
+  color: aqua
+}
+
+#heading{
+  justify-self: center;
+}
+
+#container{
+  justify-self: center;
+  background-color: #202020;
+  border-radius: 20px;
+  padding: 20px;
+  width: 300px;
+  height: 300px;
+}
+
+#searchBar,#searchButton{
+  background-color: #303030;
+  color:aqua;
+  border: aqua solid 1px;
+  border-radius: 20px;
+  padding: 5px;
+  margin-bottom: 10px;
+}
+#searchButton{
+  cursor: pointer;
+}
+#searchBar:hover,#searchButton:hover{
+  opacity: 0.8;
+}
+
+#cityandcondition,#card{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #303030;
+  color:aqua;
+  border-radius: 20px;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+#searchBar{
+  width: 230px
+}
+
+#cityandcondition{
+  height: 20px;
+}
+
+#card{
+  height: 100px;
+}
